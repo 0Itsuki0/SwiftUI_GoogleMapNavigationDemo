@@ -6,14 +6,35 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		983E2FCE2FA301960085838A /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 983E2FCD2FA301960085838A /* README.md */; };
+		983E2FD02FA301B50085838A /* demo.gif in Resources */ = {isa = PBXBuildFile; fileRef = 983E2FCF2FA301B50085838A /* demo.gif */; };
+		98411D112FA2C64A00BA0B17 /* GoogleNavigation in Frameworks */ = {isa = PBXBuildFile; productRef = 98411D102FA2C64A00BA0B17 /* GoogleNavigation */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
-		98411D012FA2C2F400BA0B17 /* GoogleNavigation.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GoogleNavigation.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		983E2FCD2FA301960085838A /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		983E2FCF2FA301B50085838A /* demo.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = demo.gif; sourceTree = "<group>"; };
+		98411D012FA2C2F400BA0B17 /* GoogleNavigationDemo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GoogleNavigationDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		983A028A2FA2E85000757BCC /* Exceptions for "GoogleNavigationDemo" folder in "GoogleNavigationDemo" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 98411D002FA2C2F400BA0B17 /* GoogleNavigationDemo */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		98411D032FA2C2F400BA0B17 /* GoogleNavigation */ = {
+		98411D032FA2C2F400BA0B17 /* GoogleNavigationDemo */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = GoogleNavigation;
+			exceptions = (
+				983A028A2FA2E85000757BCC /* Exceptions for "GoogleNavigationDemo" folder in "GoogleNavigationDemo" target */,
+			);
+			path = GoogleNavigationDemo;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -23,6 +44,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				98411D112FA2C64A00BA0B17 /* GoogleNavigation in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -32,7 +54,9 @@
 		98411CF82FA2C2F400BA0B17 = {
 			isa = PBXGroup;
 			children = (
-				98411D032FA2C2F400BA0B17 /* GoogleNavigation */,
+				983E2FCD2FA301960085838A /* README.md */,
+				983E2FCF2FA301B50085838A /* demo.gif */,
+				98411D032FA2C2F400BA0B17 /* GoogleNavigationDemo */,
 				98411D022FA2C2F400BA0B17 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -40,7 +64,7 @@
 		98411D022FA2C2F400BA0B17 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				98411D012FA2C2F400BA0B17 /* GoogleNavigation.app */,
+				98411D012FA2C2F400BA0B17 /* GoogleNavigationDemo.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -48,9 +72,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		98411D002FA2C2F400BA0B17 /* GoogleNavigation */ = {
+		98411D002FA2C2F400BA0B17 /* GoogleNavigationDemo */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 98411D0C2FA2C2F400BA0B17 /* Build configuration list for PBXNativeTarget "GoogleNavigation" */;
+			buildConfigurationList = 98411D0C2FA2C2F400BA0B17 /* Build configuration list for PBXNativeTarget "GoogleNavigationDemo" */;
 			buildPhases = (
 				98411CFD2FA2C2F400BA0B17 /* Sources */,
 				98411CFE2FA2C2F400BA0B17 /* Frameworks */,
@@ -61,13 +85,14 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				98411D032FA2C2F400BA0B17 /* GoogleNavigation */,
+				98411D032FA2C2F400BA0B17 /* GoogleNavigationDemo */,
 			);
-			name = GoogleNavigation;
+			name = GoogleNavigationDemo;
 			packageProductDependencies = (
+				98411D102FA2C64A00BA0B17 /* GoogleNavigation */,
 			);
 			productName = GoogleNavigation;
-			productReference = 98411D012FA2C2F400BA0B17 /* GoogleNavigation.app */;
+			productReference = 98411D012FA2C2F400BA0B17 /* GoogleNavigationDemo.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -78,14 +103,14 @@
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 2640;
-				LastUpgradeCheck = 2640;
+				LastUpgradeCheck = 2650;
 				TargetAttributes = {
 					98411D002FA2C2F400BA0B17 = {
 						CreatedOnToolsVersion = 26.4.1;
 					};
 				};
 			};
-			buildConfigurationList = 98411CFC2FA2C2F400BA0B17 /* Build configuration list for PBXProject "GoogleNavigation" */;
+			buildConfigurationList = 98411CFC2FA2C2F400BA0B17 /* Build configuration list for PBXProject "GoogleNavigationDemo" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -94,12 +119,15 @@
 			);
 			mainGroup = 98411CF82FA2C2F400BA0B17;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				98411D0F2FA2C64A00BA0B17 /* XCRemoteSwiftPackageReference "ios-navigation-sdk" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 98411D022FA2C2F400BA0B17 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				98411D002FA2C2F400BA0B17 /* GoogleNavigation */,
+				98411D002FA2C2F400BA0B17 /* GoogleNavigationDemo */,
 			);
 		};
 /* End PBXProject section */
@@ -109,6 +137,8 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				983E2FCE2FA301960085838A /* README.md in Resources */,
+				983E2FD02FA301B50085838A /* demo.gif in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -183,7 +213,9 @@
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
+				OTHER_LDFLAGS = "-Wl,-no_objc_class_refs_in_got";
 				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 			};
@@ -240,7 +272,9 @@
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
+				OTHER_LDFLAGS = "-Wl,-no_objc_class_refs_in_got";
 				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_COMPILATION_MODE = wholemodule;
 				VALIDATE_PRODUCT = YES;
 			};
@@ -256,6 +290,9 @@
 				DEVELOPMENT_TEAM = NLTYK5T6U3;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = GoogleNavigationDemo/Info.plist;
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "Location Usage for Navigation";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Location Usage for Navigation";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -266,6 +303,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = "-Wl,-no_objc_class_refs_in_got";
 				PRODUCT_BUNDLE_IDENTIFIER = itsuki.enjoy.GoogleNavigation;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
@@ -288,6 +326,9 @@
 				DEVELOPMENT_TEAM = NLTYK5T6U3;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = GoogleNavigationDemo/Info.plist;
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "Location Usage for Navigation";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Location Usage for Navigation";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -298,6 +339,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = "-Wl,-no_objc_class_refs_in_got";
 				PRODUCT_BUNDLE_IDENTIFIER = itsuki.enjoy.GoogleNavigation;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
@@ -313,7 +355,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		98411CFC2FA2C2F400BA0B17 /* Build configuration list for PBXProject "GoogleNavigation" */ = {
+		98411CFC2FA2C2F400BA0B17 /* Build configuration list for PBXProject "GoogleNavigationDemo" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				98411D0A2FA2C2F400BA0B17 /* Debug */,
@@ -322,7 +364,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		98411D0C2FA2C2F400BA0B17 /* Build configuration list for PBXNativeTarget "GoogleNavigation" */ = {
+		98411D0C2FA2C2F400BA0B17 /* Build configuration list for PBXNativeTarget "GoogleNavigationDemo" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				98411D0D2FA2C2F400BA0B17 /* Debug */,
@@ -332,6 +374,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		98411D0F2FA2C64A00BA0B17 /* XCRemoteSwiftPackageReference "ios-navigation-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/googlemaps/ios-navigation-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 10.12.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		98411D102FA2C64A00BA0B17 /* GoogleNavigation */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 98411D0F2FA2C64A00BA0B17 /* XCRemoteSwiftPackageReference "ios-navigation-sdk" */;
+			productName = GoogleNavigation;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 98411CF92FA2C2F400BA0B17 /* Project object */;
 }
